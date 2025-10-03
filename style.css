@@ -1,0 +1,18 @@
+
+/* Custom scrollbar for better aesthetics */
+.book-list-container::-webkit-scrollbar {
+    width: 8px;
+}
+.book-list-container::-webkit-scrollbar-thumb {
+    background-color: #a0aec0; /* Tailwind gray-400 */
+    border-radius: 4px;
+}
+.book-list-container::-webkit-scrollbar-track {
+    background: #f7fafc; /* Tailwind gray-50 */
+}
+.text-neon-green {
+    color: #4ade80; /* Tailwind green-400 */
+}
+.bg-neon-green {
+        background-color: #4ade80;
+}
